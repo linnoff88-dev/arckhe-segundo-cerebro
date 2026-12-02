@@ -128,7 +128,8 @@
       .wf-a:nth-child(2){animation-delay:.3s} .wf-a:nth-child(3){animation-delay:.6s} .wf-a:nth-child(4){animation-delay:.9s}
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/></head>
+<link href="https://linnoff88-dev.github.io/arckhe-segundo-cerebro/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-segundo-cerebro/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-segundo-cerebro/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV (T2 ativa) -->
@@ -334,7 +335,7 @@ chamada ./claude-code-docs no diretório atual.
 - Mantenha só o conteúdo (sem menus/rodapé do site).
 - Ao terminar, me diga quantos arquivos foram salvos.</pre>
 <p class="text-sm text-neutral-300 mt-3"><strong class="text-blue-400">Cómo verificar:</strong> cuenta los archivos descargados.</p>
-<pre class="font-mono text-xs sm:text-sm text-neutral-300 overflow-x-auto leading-relaxed bg-dark-800 rounded-lg p-3 mt-2">ls ~/projetos/segundo-cerebro/claude-code-docs | wc -l</pre>
+<pre class="font-mono text-xs sm:text-sm text-neutral-300 overflow-x-auto leading-relaxed bg-dark-800 rounded-lg p-3 mt-2">ls ~/projetos/arckhe-segundo-cerebro/claude-code-docs | wc -l</pre>
 <p class="text-xs text-neutral-500 mt-2">Cambia la ruta por aquella donde creaste la carpeta. La cantidad de archivos es tuya, no una constante: depende de cuánta documentación había ese día.</p>
 </div>
 <p class="text-neutral-300 mb-5 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p2">
@@ -374,10 +375,10 @@ chamada ./claude-code-docs no diretório atual.
 <div class="bg-dark-900 rounded-xl border border-blue-500/30 p-5 mb-6">
 <div class="flex items-center gap-2 mb-3 text-xs text-neutral-500"><span class="w-3 h-3 rounded-full bg-red-500/60"></span><span class="w-3 h-3 rounded-full bg-yellow-500/60"></span><span class="w-3 h-3 rounded-full bg-blue-500/60"></span><span class="ml-2 font-mono">copy-run · crear la carpeta dedicada</span></div>
 <p class="text-sm text-neutral-300 mb-3"><strong class="text-blue-400">Objetivo:</strong> crear una carpeta fuente dedicada dentro del proyecto del curso.</p>
-<pre class="font-mono text-xs sm:text-sm text-neutral-300 overflow-x-auto leading-relaxed bg-dark-800 rounded-lg p-3">mkdir -p ~/projetos/segundo-cerebro/claude-code-docs</pre>
+<pre class="font-mono text-xs sm:text-sm text-neutral-300 overflow-x-auto leading-relaxed bg-dark-800 rounded-lg p-3">mkdir -p ~/projetos/arckhe-segundo-cerebro/claude-code-docs</pre>
 <p class="text-sm text-neutral-300 mt-3"><strong class="text-blue-400">Cómo verificar:</strong> la carpeta existe y puedes listar su contenido (vacía al principio, luego con tus <code class="font-mono text-xs bg-dark-900 px-1 rounded">.md</code>).</p>
-<pre class="font-mono text-xs sm:text-sm text-neutral-300 overflow-x-auto leading-relaxed bg-dark-800 rounded-lg p-3 mt-2">ls ~/projetos/segundo-cerebro/claude-code-docs | wc -l</pre>
-<p class="text-xs text-neutral-500 mt-2">Ruta sugerida: <code class="font-mono text-xs bg-dark-900 px-1 rounded">~/projetos/segundo-cerebro/&lt;sua-pasta-fonte&gt;</code>. Usa el nombre que quieras; solo mantén junto todo lo que provenga de la misma fuente.</p>
+<pre class="font-mono text-xs sm:text-sm text-neutral-300 overflow-x-auto leading-relaxed bg-dark-800 rounded-lg p-3 mt-2">ls ~/projetos/arckhe-segundo-cerebro/claude-code-docs | wc -l</pre>
+<p class="text-xs text-neutral-500 mt-2">Ruta sugerida: <code class="font-mono text-xs bg-dark-900 px-1 rounded">~/projetos/arckhe-segundo-cerebro/&lt;sua-pasta-fonte&gt;</code>. Usa el nombre que quieras; solo mantén junto todo lo que provenga de la misma fuente.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-base font-semibold text-primary mb-2 flex items-center"><span class="mr-2">🔰</span> ¿Eres nuevo aquí? Qué hace el <code class="font-mono">mkdir -p</code></h3>

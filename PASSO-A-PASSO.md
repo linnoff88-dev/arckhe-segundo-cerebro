@@ -66,7 +66,7 @@ Baixe a documentaçêo oficial do Claude Code para uma pasta local chamada
 
 **Opçêo B — já tenho os arquivos:** junte tudo numa pasta dedicada e limpa, ex.:
 ```bash
-mkdir -p ~/projetos/segundo-cerebro/claude-code-docs
+mkdir -p ~/projetos/arckhe-segundo-cerebro/claude-code-docs
 # copie seus .md/.pdf para dentro
 ```
 
@@ -74,7 +74,7 @@ mkdir -p ~/projetos/segundo-cerebro/claude-code-docs
 
 **Como verificar:**
 ```bash
-ls ~/projetos/segundo-cerebro/claude-code-docs | wc -l   # quantos arquivos no corpus
+ls ~/projetos/arckhe-segundo-cerebro/claude-code-docs | wc -l   # quantos arquivos no corpus
 ```
 
 ---
